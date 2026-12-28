@@ -1,0 +1,120 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UserAPI | Jonathan Collins</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount:wght@100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="project-page.css">
+</head>
+<body>
+<div class="grid-bg">
+    <div class="browser-window">
+        <div class="search-bar">
+            <div class="search-dots">
+                <div class="browser-dot dot-red"></div>
+                <div class="browser-dot dot-yellow"></div>
+                <div class="browser-dot dot-green"></div>
+            </div>
+            <div class="browser-address">www.jonathan-collins-portfolio.com/projects/user-api</div>
+        </div>
+        <div class="nav">
+            <a href="index.html" class="nav-item">About Me</a>
+            <a href="index.html#projects" class="nav-item active">Projects</a>
+            <a href="index.html#skills" class="nav-item">Skills</a>
+            <a href="index.html#experience" class="nav-item">Experience</a>
+            <a href="index.html#contact" class="nav-item">Contact</a>
+            <a href="https://github.com/JonnyCollinsPlusPlus" class="nav-item-right">
+                <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/jonnypcollins/" class="nav-item">
+                <i class="fa-brands fa-linkedin"></i> LinkedIn
+            </a>
+            <a href="/images/Jonathan Collins CV.pdf" download class="nav-item">
+                <i class="fa-solid fa-file-lines"></i> CV
+            </a>
+        </div>
+
+        <main class="dp-page dp-theme-teal">
+
+            <header class="dp-hero">
+                <div class="dp-hero-text">
+                    <h1>UserAPI</h1>
+                    <p class="dp-sub">A C# .NET API that handles user logins.</p>
+                    <ul class="dp-chips">
+                        <li class="dp-chip-green">C#</li>
+                        <li class="dp-chip-green">.NET</li>
+                        <li class="dp-chip-pink">PostgreSQL</li>
+                        <li class="dp-chip-pink">JWT</li>
+                        <li class="dp-chip-beige">Deployed on Render and Neon</li>
+                    </ul>
+                </div>
+                <div class="dp-callout">
+                    <h2>Try it live</h2>
+                    <p>UserAPI is deployed and running. Render may need up to a minute to spin up once the page loads.</p>
+                    <a class="dp-btn" href="https://userapi-i3ea.onrender.com/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open the live API</a>
+                    <a class="dp-btn" href="https://github.com/JonnyCollinsPlusPlus/UserAPI"><i class="fa-brands fa-github"></i> View the code</a>
+                </div>
+            </header>
+
+            <section class="dp-intro" style="grid-template-columns: 1fr;">
+                <p>UserAPI is a C# .NET API that handles user logins. It authenticates users with <b>JWTs</b>,
+                stores data in a <b>PostgreSQL</b> database, hashes passwords with <b>BCrypt</b>, and is tested
+                automatically with <b>xUnit</b> and <b>GitHub Actions</b>. It is deployed via <b>Render</b> and <b>Neon</b>,
+                and you can try it live.</p>
+            </section>
+
+            <section class="dp-section">
+                <h2>Main features</h2>
+                <div class="dp-grid">
+                    <div class="dp-tile dp-tile-green">
+                        <h3>JWT authentication</h3>
+                        <p>Users are authenticated with JSON Web Tokens.</p>
+                    </div>
+                    <div class="dp-tile dp-tile-pink">
+                        <h3>PostgreSQL backend</h3>
+                        <p>User data is stored in a PostgreSQL database.</p>
+                    </div>
+                    <div class="dp-tile dp-tile-beige">
+                        <h3>BCrypt password hashing</h3>
+                        <p>Passwords are hashed with BCrypt.</p>
+                    </div>
+                    <div class="dp-tile dp-tile-green">
+                        <h3>Automated testing</h3>
+                        <p>xUnit tests run automatically through GitHub Actions.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="dp-section">
+                <h2>Tech stack</h2>
+                <ul class="dp-tags">
+                    <li class="dp-chip-green">C#</li>
+                    <li class="dp-chip-green">.NET</li>
+                    <li class="dp-chip-pink">PostgreSQL</li>
+                    <li class="dp-chip-pink">JWT</li>
+                    <li class="dp-chip-pink">BCrypt</li>
+                    <li class="dp-chip-beige">xUnit</li>
+                    <li class="dp-chip-beige">GitHub Actions</li>
+                    <li class="dp-chip-green">Render</li>
+                    <li class="dp-chip-green">Neon</li>
+                </ul>
+            </section>
+
+
+
+            <footer class="dp-foot">
+                <a href="index.html#projects"><i class="fa-solid fa-arrow-left"></i> Back to projects</a>
+                <a href="sync-slate.html">Next project <i class="fa-solid fa-arrow-right"></i></a>
+            </footer>
+        </main>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
