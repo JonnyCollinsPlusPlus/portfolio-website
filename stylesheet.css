@@ -1206,10 +1206,22 @@ hr.animate {
     padding-right: 5%;
     margin-top: 20px;
   }
- 
-  /* --- Gallery: fixed height so it doesn't go tiny --- */
+
+  .gallery {
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+  }
+
   .gallery img {
-    height: 160px;
+      flex: 0 0 80%;
+      width: 80%;
+      height: 200px;
+      scroll-snap-align: center;
+  }
+
+  .gallery img:hover {
+      flex: 0 0 80%;
   }
  
   /* --- Game content padding --- */
