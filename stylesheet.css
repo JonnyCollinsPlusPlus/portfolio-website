@@ -392,15 +392,17 @@ hr.animate {
     display: flex;
     width: 100%;
     gap: 5px;
+    overflow: hidden;
 }
 
 .gallery img {
+    width: 0;
+    min-width: 0;
     height: 250px;
     flex: 1;
     object-fit: cover;
     object-position: center;
-    overflow: hidden;
-    transition: 0.5s all cubic-bezier(0.175, 0.885, 0.32, 1);
+    transition: flex 0.5s cubic-bezier(0.175, 0.885, 0.32, 1);
     cursor: pointer;
 }
 
@@ -1204,8 +1206,21 @@ hr.animate {
     margin-top: 20px;
   }
 
+  .gallery {
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+  }
+
   .gallery img {
-    height: 160px;
+      flex: 0 0 80%;
+      width: 80%;
+      height: 200px;
+      scroll-snap-align: center;
+  }
+
+  .gallery img:hover {
+      flex: 0 0 80%;
   }
 
   .joystick {
