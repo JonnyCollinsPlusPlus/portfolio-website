@@ -349,7 +349,7 @@ hr.animate {
 .experience-title {
     padding-left: 10%;
     padding-top: 10px;
-    padding-bottom: 20px;
+    padding-bottom: 0px;
     text-shadow: gray 2px 2px;
 }
 
